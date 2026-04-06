@@ -1,0 +1,20 @@
+# Compiled objects
+*.o
+*.exe
+
+# Assignment 1
+assignment1-simd/formulas/program
+assignment1-simd/strings/main
+
+# Assignment 2
+assignment2-pagerank/pagerank
+
+# Assignment 3
+assignment3-openmp/gaussian_filter
+
+# Assignment 4
+assignment4-food-orders/food-orders
+
+# OS files
+.DS_Store
+Thumbs.db

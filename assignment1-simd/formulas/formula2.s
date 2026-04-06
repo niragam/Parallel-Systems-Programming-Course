@@ -133,3 +133,5 @@ formula2:
 .return_zero:
     vxorps xmm0, xmm0, xmm0
     ret
+
+.section .note.GNU-stack,"",@progbits

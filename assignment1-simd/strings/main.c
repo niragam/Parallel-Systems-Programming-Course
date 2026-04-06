@@ -19,13 +19,17 @@ int main(void) {
         }
         printf("\t%d. exit\n", numFuncs + 1);
 
-        scanf("%d", &choice);
+        if (scanf("%d", &choice) != 1) {
+            break;
+        }
 
         if (1 <= choice && choice <= numFuncs) {
             puts("Enter two strings:");
             memset(str1, 0, MAX_STR);
             memset(str2, 0, MAX_STR);
-            scanf("%255s %255s", str1, str2);
+            if (scanf("%255s %255s", str1, str2) != 2) {
+                break;
+            }
             int res = functions[choice - 1](str1, str2);
             printf("Result: %d\n", res);
         }

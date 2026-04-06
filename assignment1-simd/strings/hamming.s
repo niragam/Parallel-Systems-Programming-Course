@@ -31,3 +31,5 @@ loop:
     jne         loop
 
     ret
+
+.section .note.GNU-stack,"",@progbits

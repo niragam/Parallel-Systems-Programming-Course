@@ -8,9 +8,8 @@
 #define ALIGN32 __attribute__((aligned(32)))
 #endif
 
-/**
- * Scalar fallback for SIMD log — stores to aligned array, computes logf, reloads.
- * A true polynomial SIMD approximation (e.g. Cephes) would avoid the store/load penalty.
+/*
+ * Evaluates log lane-by-lane after storing the vector to an aligned array.
  */
 static inline __m256 log_approx_ps(__m256 x) {
     ALIGN32 float temp[8];
